@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke="#60A5FA" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 286c0-48 24-76 58-76h132c34 0 58 28 58 76l16 58c6 22-10 42-32 42-16 0-28-8-38-22l-16-22H202l-16 22c-10 14-22 22-38 22-22 0-38-20-32-42l16-58z" fill="#1E293B" stroke="#93C5FD"/>
+    <path d="M180 256v40M160 276h40" stroke="#F8FAFC" stroke-width="16"/>
+    <circle cx="320" cy="260" r="8" fill="#34D399" stroke="none"/>
+    <circle cx="344" cy="276" r="8" fill="#F43F5E" stroke="none"/>
+    <circle cx="320" cy="292" r="8" fill="#60A5FA" stroke="none"/>
+    <circle cx="296" cy="276" r="8" fill="#FBBF24" stroke="none"/>
+  </g>
+  <text x="256" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="68" fill="#F8FAFC" letter-spacing="2">PS</text>
+</svg>
